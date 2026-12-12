@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Footer">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb7185"/><animate attributeName="x1" values="0;.5;0" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="1;1.5;1" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
+<path d="M0 34 Q 150 6 300 34 T 600 34 T 900 34 T 1200 34" fill="none" stroke="url(#l)" stroke-width="3" stroke-linecap="round"><animate attributeName="d" values="M0 34 Q 150 6 300 34 T 600 34 T 900 34 T 1200 34;M0 34 Q 150 62 300 34 T 600 34 T 900 34 T 1200 34;M0 34 Q 150 6 300 34 T 600 34 T 900 34 T 1200 34" dur="6s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#f8fafc"><animateMotion dur="6s" repeatCount="indefinite" path="M0 34 Q 150 6 300 34 T 600 34 T 900 34 T 1200 34"/></circle>
+</svg>

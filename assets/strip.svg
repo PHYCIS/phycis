@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Projects and stack">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".12" stop-color="#0b1220" stop-opacity="0"/><stop offset=".88" stop-color="#0b1220" stop-opacity="0"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>
+<rect width="1200" height="54" rx="14" fill="#0b1220" stroke="#263449"/>
+<g font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" letter-spacing="2" fill="#a5c8e8">
+<text x="0" y="35">KAJIANQURAN  ✦  RACIKAI  ✦  BANGFYP  ✦  PHYMAIL  ✦  PANDA CCTV  ✦  TYPESCRIPT  ✦  GO  ✦  PYTHON  ✦  DOCKER  ✦  LINUX  ✦  KAJIANQURAN  ✦  RACIKAI  ✦  BANGFYP  ✦  PHYMAIL  ✦  PANDA CCTV  ✦  TYPESCRIPT  ✦  GO  ✦  PYTHON  ✦  DOCKER  ✦  LINUX  ✦  <animateTransform attributeName="transform" type="translate" from="0 0" to="-1180 0" dur="26s" repeatCount="indefinite"/></text>
+</g><rect width="1200" height="54" rx="14" fill="url(#f)"/></svg>

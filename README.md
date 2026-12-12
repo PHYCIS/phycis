@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="PHY" width="100%" />
+<img src="./assets/banner-v2.svg" alt="PHY" width="100%" />
 
 <br/>
 
 <a href="https://github.com/PHYCIS">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+gateways+and+web+apps;Backend%2C+frontend%2C+and+servers;TypeScript%2C+Go%2C+Python%2C+Linux" alt="Building AI gateways and web platforms" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+gateways+and+web+apps;Backend%2C+frontend%2C+and+servers;TypeScript%2C+Go%2C+Python%2C+Linux" alt="AI gateways and web apps" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=PHYCIS&style=flat-square&color=0f172a&label=profile+views" alt="Profile views" />
+
+<br/><br/>
+
+<img src="./assets/strip.svg" alt="Projects and stack" width="100%" />
 
 </div>
 
@@ -27,6 +31,8 @@ My old bio still fits: *technology is not just code, it's understanding the syst
 - Linux, Docker, Caddy, and Cloudflare for most of the infrastructure
 - I use AI tools a lot, but I still check the result in production myself
 - I try to fix things without breaking something else
+
+<img src="./assets/terminal.svg" alt="Terminal summary" width="100%" />
 
 ## What I do
 
@@ -145,6 +151,30 @@ My old bio still fits: *technology is not just code, it's understanding the syst
 
 <sub>Most of the source code is in private repos. The sites above are live if you want to see the work.</sub>
 
+<details>
+<summary><b>How I usually work</b></summary>
+<br/>
+
+1. Start from the problem, not the framework. A small tool that works beats a big system nobody asked for.
+2. Ship to staging first when real users or real money are involved.
+3. Check the live site after deploy, on a phone, the same way users open it.
+4. Back up before big changes. Keep the backup until the new version has survived a few days.
+5. Write the changelog in plain language so users know what changed.
+
+</details>
+
+<details>
+<summary><b>Tools I reach for</b></summary>
+<br/>
+
+- Editor and shell: VS Code, bash, tmux
+- API testing: curl first, then a proper client when it gets messy
+- Databases: PostgreSQL for bigger apps, MySQL when the project already uses it, SQLite for single server tools
+- Deploys: Docker Compose, systemd, Caddy, PM2 for Node apps
+- Watching things: health checks, logs, and alerts that only fire when something is actually wrong
+
+</details>
+
 ## Tech stack
 
 <div align="center">
@@ -165,7 +195,7 @@ My old bio still fits: *technology is not just code, it's understanding the syst
 
 </div>
 
----
+<img src="./assets/footer.svg" alt="" width="100%" />
 
 <div align="center">
 
