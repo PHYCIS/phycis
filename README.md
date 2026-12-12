@@ -1,20 +1,188 @@
-# 💫 About Me:
-# <br>> Exploring systems, technology, and modern software engineering with AI-assisted development.<br><br>## 🚀 About Me<br>- 💡 Passionate about system architecture & programming<br>- 🧠 Learning automation, backend logic, and infrastructure<br>- 🤖 Building alongside AI copilots<br>- 🔍 Focused on understanding how technology works behind the scenes<br>- ⚙️ Interested in APIs, servers, databases, and scalable systems<br><br>## 🛠 Tech Stack<br>```txt<br>JavaScript • Node.js • Python • SQL<br>Linux • Git • APIs • Automation • AI Tools
+<div align="center">
 
+<img src="./assets/banner.svg" alt="PHY — building systems that ship" width="100%" />
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Square Enix](https://img.shields.io/badge/SquareEnix-%23ED1C24.svg?style=for-the-badge&logo=SquareEnix&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PHYCIS&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PHYCIS&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PHYCIS&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=PHYCIS&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+<a href="https://github.com/PHYCIS">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+gateways+%26+web+platforms;Self-hosting+the+infrastructure+behind+them;TypeScript+%C2%B7+Go+%C2%B7+Python+%C2%B7+Linux" alt="Building AI gateways and web platforms" />
+</a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<br/>
 
+<img src="https://img.shields.io/badge/focus-AI%20infrastructure-0f172a?style=flat-square&logo=openai&logoColor=white" alt="Focus: AI infrastructure" />
+<img src="https://img.shields.io/badge/style-self--hosted-0f172a?style=flat-square&logo=linux&logoColor=white" alt="Style: self-hosted" />
+<img src="https://komarev.com/ghpvc/?username=PHYCIS&style=flat-square&color=0f172a&label=profile+views" alt="Profile views" />
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+---
+
+## 👋 About
+
+I'm **PHY** — I build real products and run the infrastructure behind them myself: AI gateways, web platforms, mail systems, and the VPS / reverse-proxy / database layer underneath.
+
+> *Technology is not just code, it's understanding the system behind it.*
+
+- 🔭 &nbsp;Currently building **AI gateway & routing infrastructure** — multi-provider, OpenAI-compatible, self-hosted
+- 🧱 &nbsp;Full-stack by necessity: frontend, backend, database, deployment, monitoring
+- 🐧 &nbsp;Linux-first — VPS, Caddy/Nginx, Docker, systemd, Cloudflare
+- 🤖 &nbsp;AI-assisted development, human-verified in production
+- 🎯 &nbsp;Rule I ship by: **fix it without creating a new problem**
+
+## 🧭 What I can do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI infrastructure</h3>
+      <p>Multi-provider LLM gateways with OpenAI-compatible APIs, model routing &amp; mapping, API-key management, quotas, rate limits, provider health checks, and grounded AI chat over a real corpus.</p>
+      <sub>Racikai · PhyRouter · KajianQuran AI</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧱 Full-stack products</h3>
+      <p>End-to-end web products — auth &amp; roles, admin dashboards, member portals, notifications, changelogs, Indonesian localization, and mobile-first PWA experiences.</p>
+      <sub>KajianQuran · Bangfyp · PhyMail</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Backend &amp; APIs</h3>
+      <p>REST APIs, webhooks with signature verification &amp; idempotency, background jobs and cron automation, Telegram bots, and third-party API integrations.</p>
+      <sub>Go (chi) · Node.js / Express · Python</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Frontend &amp; product UI</h3>
+      <p>Clean, fast interfaces in React, Next.js, and Svelte — design systems, dark/light themes, service workers, HLS video, and precise responsive layout down to small phones.</p>
+      <sub>TypeScript · Tailwind CSS · Vite</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐧 DevOps &amp; self-hosting</h3>
+      <p>Running production services on Linux servers: Docker Compose, systemd, reverse proxies with automatic HTTPS, process managers, staging-vs-production deploys, backups &amp; restore, and health monitoring.</p>
+      <sub>Linux · Docker · Cloudflare</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗄️ Data &amp; databases</h3>
+      <p>Schema design, migrations, reporting queries, and backup discipline across PostgreSQL, MySQL, SQLite, and Redis — plus operational SQL reporting.</p>
+      <sub>PostgreSQL · MySQL · SQLite · Redis</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💳 Payments &amp; commerce</h3>
+      <p>QRIS top-ups, payment-gateway callbacks that credit balances automatically and safely, order/refill workflows, pricing catalogs, and reseller APIs.</p>
+      <sub>Bangfyp · Racikai plans &amp; keys</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✉️ Email, streaming &amp; security</h3>
+      <p>Multi-domain catch-all email routing with OTP detection, HLS camera aggregation at scale, and the unglamorous essentials: key-only server access, intrusion prevention, rate limiting, secret hygiene, and anti-abuse controls.</p>
+      <sub>PhyMail · PANDA CCTV</sub>
+    </td>
+  </tr>
+</table>
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📖 KajianQuran</h3>
+      <p>A complete Qur'an study platform — all 114 surahs with translation, audio, tafsir, prayer times, and an AI assistant grounded in the text.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_19-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+        <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      </p>
+      <p><a href="https://kajianquran.com"><b>kajianquran.com →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Racikai</h3>
+      <p>A multi-provider AI API gateway — OpenAI-compatible routing, member keys, plans, and usage control.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+        <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=57B9E5" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Caddy-0f172a?style=flat-square&logo=caddy&logoColor=1F88C0" alt="Caddy" />
+      </p>
+      <p><a href="https://racikai.com"><b>racikai.com →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 Bangfyp</h3>
+      <p>A digital-services commerce platform — service catalog, ordering, automated QRIS top-ups, balance &amp; order tracking, admin tools, and a reseller API in an installable PWA.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+        <img src="https://img.shields.io/badge/QRIS-0f172a?style=flat-square" alt="QRIS" />
+      </p>
+      <p><a href="https://bangfyp.com"><b>bangfyp.com →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✉️ PhyMail</h3>
+      <p>Multi-domain temporary mail with catch-all routing, real-time inbox, OTP detection, and a clean macOS-style UI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Cloudflare_Workers-0f172a?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers" />
+        <img src="https://img.shields.io/badge/Email_Routing-0f172a?style=flat-square&logo=maildotru&logoColor=white" alt="Email Routing" />
+      </p>
+      <p><a href="https://mail.phycis.my.id"><b>mail.phycis.my.id →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🐼 PANDA CCTV</h3>
+      <p>A live public-camera viewer — stream catalog, favorites, search, and a fast PWA shell built for phones first.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HLS-0f172a?style=flat-square&logo=video&logoColor=white" alt="HLS" />
+        <img src="https://img.shields.io/badge/PWA-0f172a?style=flat-square&logo=pwa&logoColor=5A0FC8" alt="PWA" />
+      </p>
+      <p><a href="https://cctv.phycis.my.id"><b>cctv.phycis.my.id →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Most source repositories are private — the live products above are the public proof of work.</sub>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+**Languages & frameworks**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,go,py,react,nextjs,svelte,nodejs,express,tailwind,vite&theme=dark&perline=11" />
+  <img src="https://skillicons.dev/icons?i=ts,js,go,py,react,nextjs,svelte,nodejs,express,tailwind,vite&theme=light&perline=11" alt="TypeScript, JavaScript, Go, Python, React, Next.js, Svelte, Node.js, Express, Tailwind CSS, Vite" />
+</picture>
+
+**Data & infrastructure**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,linux,cloudflare,nginx,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,linux,cloudflare,nginx,git&theme=light" alt="PostgreSQL, MySQL, SQLite, Docker, Linux, Cloudflare, Nginx, Git" />
+</picture>
+
+</div>
+
+## 📈 Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PHYCIS&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=PHYCIS&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Built, deployed, and maintained by <b>PHY</b> · <a href="https://github.com/PHYCIS">@PHYCIS</a></sub>
+
+</div>
