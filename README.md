@@ -32,7 +32,10 @@ My old bio still fits: *technology is not just code, it's understanding the syst
 - I use AI tools a lot, but I still check the result in production myself
 - I try to fix things without breaking something else
 
-<img src="./assets/terminal.svg" alt="Terminal summary" width="100%" />
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/terminal-mobile.svg" />
+  <img src="./assets/terminal.svg" alt="Terminal summary" width="100%" />
+</picture>
 
 ## What I do
 
