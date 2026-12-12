@@ -1,95 +1,93 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="PHY — building systems that ship" width="100%" />
+<img src="./assets/banner.svg" alt="PHY" width="100%" />
 
 <br/>
 
 <a href="https://github.com/PHYCIS">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+AI+gateways+%26+web+platforms;Self-hosting+the+infrastructure+behind+them;TypeScript+%C2%B7+Go+%C2%B7+Python+%C2%B7+Linux" alt="Building AI gateways and web platforms" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+gateways+and+web+apps;Backend%2C+frontend%2C+and+servers;TypeScript%2C+Go%2C+Python%2C+Linux" alt="Building AI gateways and web platforms" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/focus-AI%20infrastructure-0f172a?style=flat-square&logo=openai&logoColor=white" alt="Focus: AI infrastructure" />
-<img src="https://img.shields.io/badge/style-self--hosted-0f172a?style=flat-square&logo=linux&logoColor=white" alt="Style: self-hosted" />
 <img src="https://komarev.com/ghpvc/?username=PHYCIS&style=flat-square&color=0f172a&label=profile+views" alt="Profile views" />
 
 </div>
 
 ---
 
-## 👋 About
+## About
 
-I'm **PHY** — I build real products and run the infrastructure behind them myself: AI gateways, web platforms, mail systems, and the VPS / reverse-proxy / database layer underneath.
+I'm PHY. I build web apps and look after the servers they run on. Most of my work is around AI gateways, dashboards, payment flows, and small tools built for a specific job.
 
-> *Technology is not just code, it's understanding the system behind it.*
+My old bio still fits: *technology is not just code, it's understanding the system behind it.*
 
-- 🔭 &nbsp;Currently building **AI gateway & routing infrastructure** — multi-provider, OpenAI-compatible, self-hosted
-- 🧱 &nbsp;Full-stack by necessity: frontend, backend, database, deployment, monitoring
-- 🐧 &nbsp;Linux-first — VPS, Caddy/Nginx, Docker, systemd, Cloudflare
-- 🤖 &nbsp;AI-assisted development, human-verified in production
-- 🎯 &nbsp;Rule I ship by: **fix it without creating a new problem**
+- Working on AI gateways, model routing, and API key management
+- I usually handle the whole thing myself: frontend, backend, database, deployment, and monitoring
+- Linux, Docker, Caddy, and Cloudflare for most of the infrastructure
+- I use AI tools a lot, but I still check the result in production myself
+- I try to fix things without breaking something else
 
-## 🧭 What I can do
+## What I do
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 AI infrastructure</h3>
-      <p>Multi-provider LLM gateways with OpenAI-compatible APIs, model routing &amp; mapping, API-key management, quotas, rate limits, provider health checks, and grounded AI chat over a real corpus.</p>
+      <h3>AI infrastructure</h3>
+      <p>LLM gateways that talk to several providers through one OpenAI-compatible API. Model routing, API keys, quotas, rate limits, and health checks. I also built AI chat that answers from a fixed set of source texts.</p>
       <sub>Racikai · PhyRouter · KajianQuran AI</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧱 Full-stack products</h3>
-      <p>End-to-end web products — auth &amp; roles, admin dashboards, member portals, notifications, changelogs, Indonesian localization, and mobile-first PWA experiences.</p>
+      <h3>Full-stack products</h3>
+      <p>Complete web apps with login, user roles, admin pages, member dashboards, notifications, and changelogs. Most of them are in Indonesian and built to work well on phones.</p>
       <sub>KajianQuran · Bangfyp · PhyMail</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Backend &amp; APIs</h3>
-      <p>REST APIs, webhooks with signature verification &amp; idempotency, background jobs and cron automation, Telegram bots, and third-party API integrations.</p>
+      <h3>Backend &amp; APIs</h3>
+      <p>REST APIs, payment webhooks, scheduled jobs, Telegram bots, and integrations with other services. Webhooks get signature checks and protection against duplicate processing.</p>
       <sub>Go (chi) · Node.js / Express · Python</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 Frontend &amp; product UI</h3>
-      <p>Clean, fast interfaces in React, Next.js, and Svelte — design systems, dark/light themes, service workers, HLS video, and precise responsive layout down to small phones.</p>
+      <h3>Frontend &amp; product UI</h3>
+      <p>Interfaces in React, Next.js, and Svelte. Dark and light themes, installable PWAs, HLS video, and layouts that still work on small phone screens.</p>
       <sub>TypeScript · Tailwind CSS · Vite</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐧 DevOps &amp; self-hosting</h3>
-      <p>Running production services on Linux servers: Docker Compose, systemd, reverse proxies with automatic HTTPS, process managers, staging-vs-production deploys, backups &amp; restore, and health monitoring.</p>
+      <h3>DevOps &amp; self-hosting</h3>
+      <p>I run my own production servers. Docker Compose, systemd, reverse proxies with automatic HTTPS, staging before production, backups, and basic health monitoring.</p>
       <sub>Linux · Docker · Cloudflare</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🗄️ Data &amp; databases</h3>
-      <p>Schema design, migrations, reporting queries, and backup discipline across PostgreSQL, MySQL, SQLite, and Redis — plus operational SQL reporting.</p>
+      <h3>Data &amp; databases</h3>
+      <p>Table design, migrations, reports, and backups in PostgreSQL, MySQL, SQLite, and Redis. I also write SQL reports for day to day operations.</p>
       <sub>PostgreSQL · MySQL · SQLite · Redis</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💳 Payments &amp; commerce</h3>
-      <p>QRIS top-ups, payment-gateway callbacks that credit balances automatically and safely, order/refill workflows, pricing catalogs, and reseller APIs.</p>
+      <h3>Payments &amp; commerce</h3>
+      <p>QRIS top-ups, automatic balance credit from payment callbacks, order and refill flows, price catalogs, and reseller APIs.</p>
       <sub>Bangfyp · Racikai plans &amp; keys</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>✉️ Email, streaming &amp; security</h3>
-      <p>Multi-domain catch-all email routing with OTP detection, HLS camera aggregation at scale, and the unglamorous essentials: key-only server access, intrusion prevention, rate limiting, secret hygiene, and anti-abuse controls.</p>
+      <h3>Email, streaming &amp; security</h3>
+      <p>Catch-all email routing across several domains with OTP detection, and an HLS viewer for public cameras. On the security side: key-only server login, rate limits, and keeping secrets out of the code.</p>
       <sub>PhyMail · PANDA CCTV</sub>
     </td>
   </tr>
 </table>
 
-## 🚀 Featured work
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📖 KajianQuran</h3>
-      <p>A complete Qur'an study platform — all 114 surahs with translation, audio, tafsir, prayer times, and an AI assistant grounded in the text.</p>
+      <h3>KajianQuran</h3>
+      <p>Qur'an study site with all 114 surahs, translation, audio, tafsir, prayer times, and an AI chat that answers from the text.</p>
       <p>
         <img src="https://img.shields.io/badge/React_19-0f172a?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
         <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -98,8 +96,8 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
       <p><a href="https://kajianquran.com"><b>kajianquran.com →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚡ Racikai</h3>
-      <p>A multi-provider AI API gateway — OpenAI-compatible routing, member keys, plans, and usage control.</p>
+      <h3>Racikai</h3>
+      <p>AI API gateway for several providers. One OpenAI-compatible endpoint, member keys, plans, and usage limits.</p>
       <p>
         <img src="https://img.shields.io/badge/Go-0f172a?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
         <img src="https://img.shields.io/badge/SQLite-0f172a?style=flat-square&logo=sqlite&logoColor=57B9E5" alt="SQLite" />
@@ -110,8 +108,8 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚀 Bangfyp</h3>
-      <p>A digital-services commerce platform — service catalog, ordering, automated QRIS top-ups, balance &amp; order tracking, admin tools, and a reseller API in an installable PWA.</p>
+      <h3>Bangfyp</h3>
+      <p>Digital services store with a catalog, ordering, automatic QRIS top-ups, balance and order tracking, admin tools, and a reseller API. It installs as a PWA.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
@@ -121,8 +119,8 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
       <p><a href="https://bangfyp.com"><b>bangfyp.com →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>✉️ PhyMail</h3>
-      <p>Multi-domain temporary mail with catch-all routing, real-time inbox, OTP detection, and a clean macOS-style UI.</p>
+      <h3>PhyMail</h3>
+      <p>Temporary mail across several domains. Catch-all routing, live inbox, OTP detection, and a simple macOS-style interface.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=node.js&logoColor=5FA04E" alt="Node.js" />
         <img src="https://img.shields.io/badge/Cloudflare_Workers-0f172a?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare Workers" />
@@ -133,8 +131,8 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🐼 PANDA CCTV</h3>
-      <p>A live public-camera viewer — stream catalog, favorites, search, and a fast PWA shell built for phones first.</p>
+      <h3>PANDA CCTV</h3>
+      <p>Live public camera viewer with search and favorites. Built as a PWA, mostly for phones.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
         <img src="https://img.shields.io/badge/HLS-0f172a?style=flat-square&logo=video&logoColor=white" alt="HLS" />
@@ -145,9 +143,9 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
   </tr>
 </table>
 
-<sub>Most source repositories are private — the live products above are the public proof of work.</sub>
+<sub>Most of the source code is in private repos. The sites above are live if you want to see the work.</sub>
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
