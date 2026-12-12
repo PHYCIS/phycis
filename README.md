@@ -167,18 +167,6 @@ I'm **PHY** — I build real products and run the infrastructure behind them mys
 
 </div>
 
-## 📈 Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PHYCIS&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=PHYCIS&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
 ---
 
 <div align="center">
