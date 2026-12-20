@@ -154,6 +154,37 @@ My old bio still fits: *technology is not just code, it's understanding the syst
 
 <sub>Most of the source code is in private repos. The sites above are live if you want to see the work.</sub>
 
+## Open source
+
+Small Go tools extracted from production systems, each solving one real problem. Zero dependencies, tested, MIT licensed.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PHYCIS/llm-model-auditor">llm-model-auditor</a></h3>
+      <p>Audit every model on an OpenAI compatible endpoint with real chat, tool calling, and reasoning probes. Classifies models as agent-ready, chat-only, or dead.</p>
+      <sub>Go CLI · agent infrastructure</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PHYCIS/deepai-tool-bridgd">deepai-tool-bridge</a></h3>
+      <p>OpenAI tool calling for text only chat backends. Strict JSON protocol prompt, tolerant parsing, streaming and non-streaming tool_calls.</p>
+      <sub>Go library · tool calling</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PHYCIS/telegram-bot-ui-kit">telegram-bot-ui-kit</a></h3>
+      <p>Creative Telegram bot screens in one visual language: window header, blockquotes, animated custom emoji, colored buttons, plain text fallback.</p>
+      <sub>Go library · Telegram bots</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/PHYCIS/reasoning-normalizer">reasoning-normalizer</a></h3>
+      <p>Normalize reasoning effort across LLM providers. Maps none, minimal, medium, and xhigh onto the dialect each upstream actually accepts.</p>
+      <sub>Go library · LLM gateways</sub>
+    </td>
+  </tr>
+</table>
+
 <details>
 <summary><b>How I usually work</b></summary>
 <br/>
